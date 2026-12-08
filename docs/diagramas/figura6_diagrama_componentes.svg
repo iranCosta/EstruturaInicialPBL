@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1200" viewBox="0 0 1500 1200" font-family="DejaVu Sans, Verdana, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="op" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#444" stroke-width="1.5"/></marker>
+<marker id="re" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#fff" stroke="#444" stroke-width="1.3"/></marker>
+</defs>
+<rect width="1500" height="1200" fill="#ffffff"/>
+<text x="30" y="38" font-size="19" font-weight="bold" fill="#1f3864">Figura 6 – Diagrama de Componentes (SuporteTech / SGC)</text>
+<rect x="170" y="75" width="190" height="80" rx="8" fill="#f1f1f1" stroke="#777777" stroke-width="1.6"/>
+<text x="265.0" y="113.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Navegador / App</text>
+<text x="265.0" y="127.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">Cliente e Atendente</text>
+<rect x="384" y="75" width="190" height="80" rx="8" fill="#ddf2f2" stroke="#2a9d9d" stroke-width="1.6"/>
+<text x="479.0" y="103.25" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">«container»</text>
+<text x="479.0" y="120.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Keycloak</text>
+<text x="479.0" y="134.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">IdP OAuth 2.0 / OIDC</text>
+<rect x="30" y="185" width="1440" height="755" rx="14" fill="#fafafa" stroke="#999" stroke-width="1.6"/>
+<text x="1455" y="205" font-size="12" font-weight="bold" fill="#555" text-anchor="end" font-style="normal">Sistema SGC – Monólito Modular em 4 camadas (Backend, API Gateway e Worker)</text>
+<rect x="45" y="225" width="1410" height="150" rx="8" fill="#f1f6fd" stroke="#4a90d9" stroke-width="1" stroke-opacity=".5"/>
+<text x="58" y="305" font-size="11.5" font-weight="bold" fill="#4a90d9" text-anchor="start" font-style="normal">Apresentação</text>
+<rect x="45" y="405" width="1410" height="150" rx="8" fill="#f5f2fc" stroke="#8a63d2" stroke-width="1" stroke-opacity=".5"/>
+<text x="58" y="485" font-size="11.5" font-weight="bold" fill="#8a63d2" text-anchor="start" font-style="normal">Aplicação</text>
+<rect x="45" y="585" width="1410" height="150" rx="8" fill="#f0f9f4" stroke="#3f9e75" stroke-width="1" stroke-opacity=".5"/>
+<text x="58" y="665" font-size="11.5" font-weight="bold" fill="#3f9e75" text-anchor="start" font-style="normal">Domínio</text>
+<rect x="45" y="765" width="1410" height="150" rx="8" fill="#fef6ec" stroke="#e08a2e" stroke-width="1" stroke-opacity=".5"/>
+<text x="58" y="845" font-size="11.5" font-weight="bold" fill="#e08a2e" text-anchor="start" font-style="normal">Infraestrutura</text>
+<rect x="170" y="252" width="190" height="96" rx="8" fill="#e3eefb" stroke="#4a90d9" stroke-width="1.6"/>
+<text x="265.0" y="291.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Interface Web (React)</text>
+<text x="265.0" y="305.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">validação inline, status/SLA</text>
+<text x="265.0" y="320.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">telas 4.1 a 4.4</text>
+<rect x="384" y="252" width="190" height="96" rx="8" fill="#e3eefb" stroke="#4a90d9" stroke-width="1.6"/>
+<text x="479.0" y="291.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">API Gateway</text>
+<text x="479.0" y="305.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">TLS 1.3 · rate limit</text>
+<text x="479.0" y="320.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">valida JWT · RBAC</text>
+<rect x="598" y="252" width="190" height="96" rx="8" fill="#e3eefb" stroke="#4a90d9" stroke-width="1.6"/>
+<text x="693.0" y="291.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Controllers REST</text>
+<text x="693.0" y="305.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">contratos HTTP/JSON</text>
+<text x="693.0" y="320.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">DTOs e validação</text>
+<rect x="170" y="432" width="190" height="96" rx="8" fill="#ece6f8" stroke="#8a63d2" stroke-width="1.6"/>
+<text x="265.0" y="471.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">GestaoUsuarios</text>
+<text x="265.0" y="485.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">cadastro, perfis</text>
+<text x="265.0" y="500.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">consentimento LGPD</text>
+<rect x="384" y="432" width="190" height="96" rx="8" fill="#ece6f8" stroke="#8a63d2" stroke-width="1.6"/>
+<text x="479.0" y="471.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">ServicoAuditoria</text>
+<text x="479.0" y="485.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">log_auditoria</text>
+<text x="479.0" y="500.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">(append-only)</text>
+<rect x="598" y="432" width="618" height="96" rx="8" fill="#ece6f8" stroke="#8a63d2" stroke-width="1.6"/>
+<text x="907.0" y="471.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">GestaoChamados</text>
+<text x="907.0" y="485.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">abertura, atribuição, atualização de status e histórico</text>
+<text x="907.0" y="500.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">casos de uso, transações e publicação de eventos</text>
+<rect x="1240" y="432" width="190" height="96" rx="8" fill="#ece6f8" stroke="#8a63d2" stroke-width="1.6"/>
+<text x="1335.0" y="469.75" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Orquestrador de</text>
+<text x="1335.0" y="486.75" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Notificações</text>
+<text x="1335.0" y="501.25" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">publica eventos na fila</text>
+<rect x="170" y="612" width="190" height="96" rx="8" fill="#dff2e8" stroke="#3f9e75" stroke-width="1.6"/>
+<text x="265.0" y="651.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">ValidadorLGPD</text>
+<text x="265.0" y="665.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">consentimento/anonimização</text>
+<text x="265.0" y="680.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">(RN06)</text>
+<rect x="384" y="612" width="190" height="96" rx="8" fill="#dff2e8" stroke="#3f9e75" stroke-width="1.6"/>
+<text x="479.0" y="648.25" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">«interface»</text>
+<text x="479.0" y="665.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Repository</text>
+<text x="479.0" y="679.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">inversão de dependência</text>
+<rect x="598" y="612" width="190" height="96" rx="8" fill="#dff2e8" stroke="#3f9e75" stroke-width="1.6"/>
+<text x="693.0" y="651.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">RegrasSLA</text>
+<text x="693.0" y="665.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">prazo limite e alerta 80%</text>
+<text x="693.0" y="680.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">(RN05, RF08)</text>
+<rect x="812" y="612" width="190" height="96" rx="8" fill="#dff2e8" stroke="#3f9e75" stroke-width="1.6"/>
+<text x="907.0" y="651.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">ValidadorPermissoes</text>
+<text x="907.0" y="665.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">isolamento por clienteId</text>
+<text x="907.0" y="680.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">(RN02)</text>
+<rect x="1026" y="612" width="190" height="96" rx="8" fill="#dff2e8" stroke="#3f9e75" stroke-width="1.6"/>
+<text x="1121.0" y="651.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Estados (State)</text>
+<text x="1121.0" y="665.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">transições válidas</text>
+<text x="1121.0" y="680.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">(RN03)</text>
+<rect x="170" y="792" width="404" height="96" rx="8" fill="#fdebd5" stroke="#e08a2e" stroke-width="1.6"/>
+<text x="372.0" y="831.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Repositórios PostgreSQL</text>
+<text x="372.0" y="845.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">implementam Repository · optimistic locking (versao)</text>
+<text x="372.0" y="860.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">sequence seq_protocolo_chamado (RN01)</text>
+<rect x="598" y="792" width="190" height="96" rx="8" fill="#fdebd5" stroke="#e08a2e" stroke-width="1.6"/>
+<text x="693.0" y="838.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Adaptadores (Strategy)</text>
+<text x="693.0" y="852.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">Push · SMTP · WhatsApp</text>
+<rect x="812" y="792" width="404" height="96" rx="8" fill="#fdebd5" stroke="#e08a2e" stroke-width="1.6"/>
+<text x="1014.0" y="831.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Worker de Notificações</text>
+<text x="1014.0" y="845.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">consome a fila · retentativa exponencial</text>
+<text x="1014.0" y="860.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">escolhe o canal via CanalNotificacaoStrategy</text>
+<rect x="1240" y="792" width="190" height="96" rx="8" fill="#fdebd5" stroke="#e08a2e" stroke-width="1.6"/>
+<text x="1335.0" y="838.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Cliente Redis</text>
+<text x="1335.0" y="852.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">fila de eventos</text>
+<rect x="170" y="985" width="404" height="80" rx="8" fill="#f1f1f1" stroke="#777777" stroke-width="1.6"/>
+<text x="372.0" y="1006.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">«container»</text>
+<text x="372.0" y="1023.0" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">PostgreSQL 16</text>
+<text x="372.0" y="1037.5" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">volume persistente + backup diário</text>
+<text x="372.0" y="1052.0" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">schemas: sgc e keycloak</text>
+<rect x="598" y="985" width="190" height="80" rx="8" fill="#f1f1f1" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="693.0" y="1023.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">APIs de Mensageria</text>
+<text x="693.0" y="1037.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">Push · SMTP · WhatsApp</text>
+<rect x="1240" y="985" width="190" height="80" rx="8" fill="#f1f1f1" stroke="#777777" stroke-width="1.6"/>
+<text x="1335.0" y="1013.25" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">«container»</text>
+<text x="1335.0" y="1030.25" font-size="13" font-weight="bold" fill="#222" text-anchor="middle" font-style="normal">Redis 7</text>
+<text x="1335.0" y="1044.75" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal">fila de eventos</text>
+<path d="M265,155 V252" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="275" y="175" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">HTTPS · TLS 1.3</text>
+<path d="M479,252 V155" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<text x="487" y="175" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">OIDC · valida JWT (JWKS)</text>
+<path d="M360,300 H384" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M574,300 H598" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M693,348 V432" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M650,348 V390 H265 V432" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M598,480 H574" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M1216,480 H1240" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M265,528 V612" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M479,528 V612" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M690,528 V612" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M907,528 V612" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M1120,528 V612" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M479,792 V708" fill="none" stroke="#444" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#re)"/>
+<text x="487" y="752" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">«realize»</text>
+<path d="M1335,528 V792" fill="none" stroke="#444" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#op)"/>
+<text x="1343" y="660" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">publica evento</text>
+<path d="M1240,840 H1216" fill="none" stroke="#444" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#op)"/>
+<path d="M812,840 H788" fill="none" stroke="#444" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#op)"/>
+<path d="M365,888 V985" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="373" y="950" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">SQL · 5432</text>
+<path d="M693,888 V985" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="701" y="950" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">HTTPS · SMTP</text>
+<path d="M1335,888 V985" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="1343" y="950" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">RESP · 6379</text>
+<path d="M479,75 V56 H12 V1100 H300 V1065" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="24" y="1090" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" font-style="normal" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Keycloak usa o PostgreSQL (esquema próprio)</text>
+<text x="30" y="1150" font-size="11" font-weight="normal" fill="#555" text-anchor="start" font-style="normal">Seta cheia: dependência / chamada síncrona | Tracejada aberta: comunicação assíncrona (fila Redis) | Tracejada com triângulo vazado: implementa a interface Repository.</text>
+<text x="30" y="1172" font-size="11" font-weight="normal" fill="#555" text-anchor="start" font-style="normal">Aplicação e Domínio dependem apenas das interfaces Repository; a Infraestrutura as implementa. Refs: RF01–RF10, RN01–RN06, RNF01–RNF06, ADR-001 a ADR-003.</text>
+</svg>
